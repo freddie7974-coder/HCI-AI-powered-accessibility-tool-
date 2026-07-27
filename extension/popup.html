@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <!-- ── Screen 1: Onboarding Step 1 ──────────────────────────────────── -->
+  <div id="screen-onboard-1" class="screen">
+    <div class="onboard-wrap">
+      <div class="step-dots">
+        <div class="dot active"></div><div class="dot"></div><div class="dot"></div>
+      </div>
+      <div class="onboard-icon">♿</div>
+      <div class="onboard-text">
+        <h2>Welcome to Mwangaza AI</h2>
+        <p>Making the web easier to read for everyone. Let us show you how in 3 quick steps.</p>
+      </div>
+      <div class="onboard-actions">
+        <button id="ob1-next" class="btn-primary">Next →</button>
+        <span id="ob1-skip" class="skip-link">Skip for now</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Screen 2: Onboarding Step 2 ──────────────────────────────────── -->
+  <div id="screen-onboard-2" class="screen">
+    <div class="onboard-wrap">
+      <div class="step-dots">
+        <div class="dot"></div><div class="dot active"></div><div class="dot"></div>
+      </div>
+      <div class="onboard-icon">✨</div>
+      <div class="onboard-text">
+        <h2>Simplify Any Page</h2>
+        <p>Click "Simplify This Page" and Mwangaza AI will rewrite complex text into plain, easy language you can understand right away.</p>
+      </div>
+      <div class="onboard-actions">
+        <button id="ob2-next" class="btn-primary">Next →</button>
+        <span id="ob2-skip" class="skip-link">Skip for now</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Screen 3: Onboarding Step 3 ──────────────────────────────────── -->
+  <div id="screen-onboard-3" class="screen">
+    <div class="onboard-wrap">
+      <div class="step-dots">
+        <div class="dot"></div><div class="dot"></div><div class="dot active"></div>
+      </div>
+      <div class="onboard-icon">🌍</div>
+      <div class="onboard-text">
+        <h2>Translate & Adapt</h2>
+        <p>Translate pages to Swahili, Kikuyu, or English. Adjust fonts, contrast, and more — all from one place.</p>
+      </div>
+      <div class="onboard-actions">
+        <button id="ob3-done" class="btn-primary">Get Started</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Screen 4: Main ────────────────────────────────────────────────── -->
+  <div id="screen-main" class="screen">
+    <div class="popup-header">
+      <h1>MWANGAZA AI</h1>
+      <p>Web accessibility for everyone</p>
+    </div>
+
+    <div class="popup-body">
+      <button id="btn-simplify"  class="btn-primary">✨ Simplify This Page</button>
+      <button id="btn-translate" class="btn-outline">🌍 Translate to Swahili</button>
+      <button id="btn-describe"  class="btn-outline">🖼️ Describe Images</button>
+      <button id="btn-summarise" class="btn-outline">📋 Summarise Page</button>
+
+      <div class="divider"></div>
+      <div class="section-label">Accessibility</div>
+
+      <div class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">High Contrast</span>
+          <span class="toggle-desc">Increases colour contrast</span>
+        </div>
+        <div id="toggle-contrast" class="toggle"></div>
+      </div>
+      <div class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Large Font</span>
+          <span class="toggle-desc">Increases text size by 20%</span>
+        </div>
+        <div id="toggle-font" class="toggle"></div>
+      </div>
+      <div class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Dyslexia Font</span>
+          <span class="toggle-desc">Applies Lexend font</span>
+        </div>
+        <div id="toggle-dyslexia" class="toggle"></div>
+      </div>
+      <div class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Simplify UI</span>
+          <span class="toggle-desc">Cleans up page layout</span>
+        </div>
+        <div id="toggle-ui" class="toggle"></div>
+      </div>
+    </div>
+
+    <div class="popup-footer">
+      <span id="status-text" class="status-text"></span>
+      <svg id="btn-open-settings" class="gear-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ── Screen 5: Loading ──────────────────────────────────────────────── -->
+  <div id="screen-loading" class="screen">
+    <div class="loading-screen">
+      <div class="loading-logo">MWANGAZA AI</div>
+      <div class="spinner"></div>
+      <div class="loading-text">
+        <h3 id="loading-msg">Processing…</h3>
+        <p>This may take a few seconds</p>
+      </div>
+      <div class="progress-bar"><div class="progress-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ── Screen 6: Result ───────────────────────────────────────────────── -->
+  <div id="screen-result" class="screen">
+    <div class="results-header">
+      <div class="results-badge">
+        <div class="check-icon">✓</div>
+        <span id="result-label">Done</span>
+      </div>
+    </div>
+    <div class="results-body">
+      <div id="result-tag" class="simplified-tag"></div>
+      <div id="result-content" class="result-text"></div>
+      <div id="result-keypoints" class="keypoints" style="display:none;"></div>
+      <div class="result-actions">
+        <button id="btn-back" class="btn-outline-sm">← Back</button>
+        <button id="btn-inject" class="btn-primary-sm">Show on Page</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Screen 7: Settings ─────────────────────────────────────────────── -->
+  <div id="screen-settings" class="screen">
+    <div class="settings-header">
+      <span id="btn-close-settings" class="back-btn">←</span>
+      <h2>Settings</h2>
+    </div>
+    <div class="settings-body">
+      <div class="settings-group">
+        <div class="settings-group-label">Language</div>
+        <div class="lang-selector">
+          <div class="lang-btn active" data-lang="Swahili">🇰🇪 Swahili</div>
+          <div class="lang-btn" data-lang="English">🇬🇧 English</div>
+          <div class="lang-btn" data-lang="Kikuyu">🇰🇪 Kikuyu</div>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <div class="settings-group-label">Reading Level</div>
+        <div class="slider-labels"><span>Simple</span><span>Detailed</span></div>
+        <input id="slider-reading" type="range" min="1" max="3" value="1" class="mw-slider">
+        <div class="slider-labels" style="margin-top:4px;">
+          <span id="reading-level-label" class="reading-label">Simple (Grade 3)</span>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <div class="settings-group-label">Backend URL</div>
+        <input id="input-backend" type="text" class="text-input" value="http://127.0.0.1:5001" placeholder="http://127.0.0.1:5001">
+        <p class="input-hint">Change this if your Flask server runs on a different address.</p>
+      </div>
+
+      <button id="btn-save-settings" class="save-btn">Save Settings</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

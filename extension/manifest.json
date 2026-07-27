@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Mwangaza AI",
+  "short_name": "Mwangaza",
+  "version": "3.0",
+  "description": "AI-powered web accessibility for elderly users — simplify, translate, describe images, and clean up any webpage.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:5001/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
